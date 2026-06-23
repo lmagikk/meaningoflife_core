@@ -1,5 +1,6 @@
 package net.lmagikk.meaningoflife_core;
 
+import net.lmagikk.meaningoflife_core.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -27,6 +28,8 @@ public class MoLCore {
     public MoLCore(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
+
+        ModItems.register(modEventBus);
 
 
         // Register ourselves for server and other game events we are interested in.

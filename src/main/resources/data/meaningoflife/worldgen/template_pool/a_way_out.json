@@ -1,0 +1,17 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "meaningoflife:a_way_out",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element",
+        "restrict_to_blocks": [
+          "minecraft:end_stone"
+        ]
+      }
+    }
+  ]
+}
